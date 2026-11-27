@@ -1,6 +1,6 @@
-# MonitorHQ API client for JavaScript and TypeScript
+# MonitorHQ SDK for JavaScript and TypeScript
 
-TypeScript and JavaScript client for the [MonitorHQ API](https://monitorhq.com.au/docs): Australian company, trust, sole trader and ABN monitoring. Track ASIC and ABR changes, PPSR registrations, trade marks and licence registers, read entity snapshots and history, and verify webhooks.
+Official TypeScript and JavaScript SDK for the [MonitorHQ API](https://monitorhq.com.au/docs): Australian company, trust, sole trader and ABN monitoring. Track ASIC and ABR changes, PPSR registrations, trade marks and licence registers, read entity snapshots and history, and verify webhooks.
 
 ## Install
 

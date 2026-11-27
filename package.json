@@ -1,7 +1,7 @@
 {
   "name": "monitorhq",
-  "version": "1.0.1",
-  "description": "TypeScript and JavaScript client for the MonitorHQ API: Australian company, trust, sole trader and ABN monitoring. Track ASIC, ABR, PPSR, trade mark and licence register changes, and verify webhooks.",
+  "version": "1.0.2",
+  "description": "TypeScript and JavaScript SDK for the MonitorHQ API: Australian company, trust, sole trader and ABN monitoring. Track ASIC, ABR, PPSR, trade mark and licence register changes, and verify webhooks.",
   "keywords": [
     "monitorhq",
     "abn",
@@ -12,7 +12,7 @@
     "monitoring",
     "webhooks",
     "australia",
-    "api-client"
+    "sdk"
   ],
   "homepage": "https://monitorhq.com.au",
   "repository": {

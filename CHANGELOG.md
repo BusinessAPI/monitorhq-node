@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 - 2026-11-27
+
+- README and package description say SDK.
+
 ## 1.0.1 - 2026-11-27
 
 - README title and wording.
