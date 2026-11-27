@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 - 2026-11-27
+
+- Fix the CI and publish workflows
+
 ## 1.0.3 - 2026-11-27
 
 - Add CI and publish workflows
