@@ -1,0 +1,81 @@
+{
+  "name": "monitorhq",
+  "version": "1.0.0",
+  "description": "TypeScript and JavaScript client for the MonitorHQ API: Australian company, trust, sole trader and ABN monitoring. Track ASIC, ABR, PPSR, trade mark and licence register changes, and verify webhooks.",
+  "keywords": [
+    "monitorhq",
+    "abn",
+    "acn",
+    "asic",
+    "abr",
+    "ppsr",
+    "monitoring",
+    "webhooks",
+    "australia",
+    "api-client"
+  ],
+  "homepage": "https://monitorhq.com.au",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BusinessAPI/monitorhq-node.git"
+  },
+  "bugs": "https://github.com/BusinessAPI/monitorhq-node/issues",
+  "license": "MIT",
+  "author": "Business API <dev@businessapi.com.au>",
+  "type": "module",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    },
+    "./webhooks": {
+      "import": {
+        "types": "./dist/esm/webhooks.d.ts",
+        "default": "./dist/esm/webhooks.js"
+      },
+      "require": {
+        "types": "./dist/cjs/webhooks.d.ts",
+        "default": "./dist/cjs/webhooks.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "typesVersions": {
+    "*": {
+      "webhooks": [
+        "./dist/esm/webhooks.d.ts"
+      ]
+    }
+  },
+  "files": [
+    "dist",
+    "operations.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json && tsc -p tsconfig.cjs.json && echo '{\"type\":\"commonjs\"}' > dist/cjs/package.json",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "test": "npm run typecheck && vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
