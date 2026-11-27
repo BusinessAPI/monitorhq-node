@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { MonitorHQ, MonitorHQError } from '../src/index.js';
+import { MonitorHQ, MonitorHQError, VERSION } from '../src/index.js';
 import { BASE, UUID, client, json, mockFetch, monitoringRow, page } from './helpers.js';
 
 describe('construction', () => {
@@ -16,7 +16,7 @@ describe('construction', () => {
     expect(m.calls[0]!.url).toBe('https://example.test/api/v1/account');
     expect(m.calls[0]!.headers.Authorization).toBe('Bearer mhq_xxx_test_token');
     expect(m.calls[0]!.headers.Accept).toBe('application/json');
-    expect(m.calls[0]!.headers['User-Agent']).toMatch(/^monitorhq-node\/1\.0\.0 my-app\/1\.0$/);
+    expect(m.calls[0]!.headers['User-Agent']).toMatch(new RegExp(`^monitorhq-node/${VERSION.replace(/\./g, '\\.')} my-app/1\\.0$`));
   });
 
   it('does not leak the key through JSON or error messages', () => {
